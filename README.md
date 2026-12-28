@@ -15,7 +15,7 @@ and then checks its own work against the design until the two match.
 
 <br />
 
-<img src="assets/showcase.webp" alt="Six landing pages built by an AI agent with the design-to-code skill" width="100%" />
+<img src="assets/showcase.webp" alt="Five landing pages built by an AI agent with the design-to-code skill" width="100%" />
 
 <sub>Every page above was built by an AI agent from nothing but a design image.</sub>
 
@@ -37,7 +37,7 @@ skill, and the agent did the rest:
 - made it responsive for screen sizes the design never showed
 - took screenshots of its own build, compared them against the design, and fixed the differences
 
-The result is six working Next.js sites you can clone, run, and read. The comparisons below put the
+The result is five working Next.js sites you can clone, run, and read. The comparisons below put the
 original design image next to what the agent shipped.
 
 > The skill is the product. The websites are the proof.
@@ -68,11 +68,7 @@ original design image next to what the agent shipped.
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <img src="assets/web6-arix.webp" alt="arix: design image on top, coded result below" />
-      <p><b>arix</b> · animated brand guidelines<br /><sub>Top: design image. Bottom: the built page. Dot-grid hero, brand tabs, and showcase video card.</sub></p>
-    </td>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <img src="assets/web1-agentwork.webp" alt="Agentwork: the coded landing page" />
       <p><b>Agentwork</b> · AI workplace assistant<br /><sub>Built from one full-page screenshot pasted into chat. The app window in the hero is real DOM, not an image.</sub></p>
     </td>
@@ -96,13 +92,12 @@ skills/
 │       ├── motion.md
 │       ├── verification.md
 │       └── evaluations.md
-├── websites/                  six sites built with the skill
+├── websites/                  five sites built with the skill
 │   ├── web1/  Agentwork
 │   ├── web2/  AutoSend
 │   ├── web3/  Medusa
 │   ├── web4/  AccessGrid      (Next.js app lives in web4/app)
-│   ├── web5/  Terms
-│   └── web6/  arix
+│   └── web5/  Terms
 └── assets/                    README images
 ```
 
@@ -213,7 +208,7 @@ Each site is a standalone Next.js 16 project.
 
 ```bash
 git clone https://github.com/Atharvsinh-codez/skills.git
-cd skills/websites/web1        # or web2, web3, web5, web6
+cd skills/websites/web1        # or web2, web3, web5
 npm install
 npm run dev
 ```
@@ -253,7 +248,7 @@ It still works. The Medusa example was built from a soft, low-res reference. The
 <details>
 <summary><b>Which framework does it output?</b></summary>
 <br />
-Whatever your project uses. If you start from an empty folder, it picks a sensible modern stack. All six examples here use Next.js 16 and React 19.
+Whatever your project uses. If you start from an empty folder, it picks a sensible modern stack. All five examples here use Next.js 16 and React 19.
 </details>
 
 <details>
